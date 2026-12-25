@@ -74,7 +74,7 @@ public class gpacalculator {
 
             switch (choice) {
 
-                // CASE 0: SGPA CALCULATOR
+               
 
                 case 0: {
 
@@ -126,7 +126,7 @@ public class gpacalculator {
                 }
 
 
-                // CASE 1: SUBJECT GRADE
+               
 
                 case 1: {
 
@@ -230,7 +230,7 @@ public class gpacalculator {
                 }
 
 
-                // CASE 2: CGPA CALCULATOR
+                
 
                 case 2: {
 
@@ -266,7 +266,7 @@ public class gpacalculator {
                 }
 
 
-                // CASE 3: ATTENDANCE PLANNER
+                
 
                 case 3: {
 
